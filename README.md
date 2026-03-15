@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there 👋 I'm Harsha Vardhana Kumar
 
-<!--
-**harshavardhanakumardotcom/harshavardhanakumardotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech (AI&Ds) Student  
+🤖 Aspiring AI Engineer  
+💻 Interested in Machine Learning and AI
 
-Here are some ideas to get you started:
+ Skills:
+- Python
+- Machine Learning
+- Deep Learning
+- Flask
+- DSA
+- HTML
+- CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  PROJECTS:
+🌱 AgriGuard – Crop disease detection system  
+💅 Early Disease Detection using Nail Images
+
+#connect with me via,
+LinkedIn : www.linkedin.com/in/harshavardhanakumar-gottipati-b47b24337
